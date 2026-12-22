@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | **SmartDisposal** | Checks whether a product is biodegradable and suggests greener alternatives | [Live](https://smart-disposal.vercel.app) · [Code](https://github.com/Debjit-prime/Smart-Disposal) |
 | **DhabaOS** | One platform for busy dhabas: kitchen display, scan-to-order and more | [Code](https://github.com/Debjit-prime/Dhaba) |
-| **Chandra Sthaan-I** | 3D digital twin of a sustainable lunar base | [Live](https://debjit-prime.github.io/Chandra-Sthaan-I/) |
+| **NER-LEWS** | A full stack solution for landslide disaster management | [Live](https://ner-lews.vercel.app/) · [Code](https://github.com/Debjit-prime/NER-LEWS) |
 
 ## Tech stack
 
